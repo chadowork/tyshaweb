@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom colors */
+.border-red-500 {
+  border-color: #ef4444;
+}
+
+.bg-red-500 {
+  background-color: #ef4444;
+}
+
+.text-red-500 {
+  color: #ef4444;
+}
+
+
